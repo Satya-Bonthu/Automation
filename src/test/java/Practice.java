@@ -36,7 +36,7 @@ public class Practice {
 
             }
         }
-
+driver.quit();
         
     }
 }
